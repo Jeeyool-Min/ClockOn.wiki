@@ -1,1 +1,8 @@
-Welcome to the EzenFinal wiki!
+# Final Project ClockOn
+### 2021.07.01 ~ 2021.08.31 
+
+
+**정기 회의**
+
+`화 : 화요일 저녁 10시`
+`토 : 유연하게, 금요일에 정하기`
